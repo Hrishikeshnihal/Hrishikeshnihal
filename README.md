@@ -81,7 +81,7 @@
 ### Connect
 
 <div align="center">
-  <a href="https://hrishikesh-nihal.pages.dev">
+  <a href="https://hrishikesh-nihal-portfolio.pages.dev/#home">
     <img src="https://img.shields.io/badge/Portfolio-hrishikesh--nihal.pages.dev-2563EB?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/hrishikesh-nihal/">
