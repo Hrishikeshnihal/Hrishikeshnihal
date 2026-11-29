@@ -18,7 +18,7 @@
 - **Full Stack Developer Intern @ CyberKing** (Jul – Aug 2026) — built frontend & backend modules, APIs, and internal software systems.
 - Focused on **full-stack development, systems tooling, Android development, and local-first AI workflows**.
 - Active in **open-source contributions** and shipping clean, real-world projects.
-- Portfolio: **[hrishikesh-nihal.pages.dev]((https://hrishikesh-nihal-portfolio.pages.dev/#home))** · Reach me at **nihalhrishikesh@gmail.com**
+- Portfolio: **[hrishikesh-nihal.pages.dev](https://hrishikesh-nihal-portfolio.pages.dev/#home)** · Reach me at **nihalhrishikesh@gmail.com**
 
 ---
 
